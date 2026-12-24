@@ -32,6 +32,12 @@ the Mac sleeps, model speeds stay live and the phone shows when the Mac was last
 
 Then type the address in the app, for example `monitor.example.ts.net`.
 
+## Install on Android
+
+Download [AI-Pocket-Monitor-1.0.apk](https://github.com/abc3-Mac/ai-pocket-monitor/releases/download/v1.0/AI-Pocket-Monitor-1.0.apk)
+on the phone and open it (Android 10 or later). Android asks you to allow installing from your browser, because it is not
+from the Play Store. There is no iPhone download: build that one yourself, below.
+
 ## Build the apps
 
 - **iPhone:** Xcode 27 and [XcodeGen](https://github.com/yonaskolb/XcodeGen). In `ios/project.yml` set your own team and
